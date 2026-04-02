@@ -1,0 +1,3 @@
+module.exports=[73620,(a,b,c)=>{}];
+
+//# sourceMappingURL=_next-internal_server_app_%28public%29_cars_page_actions_0yeofe2.js.map

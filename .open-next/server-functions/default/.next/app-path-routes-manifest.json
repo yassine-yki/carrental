@@ -1,0 +1,21 @@
+{
+  "/(admin)/admin/bookings/page": "/admin/bookings",
+  "/(admin)/admin/cars/[id]/edit/page": "/admin/cars/[id]/edit",
+  "/(admin)/admin/cars/new/page": "/admin/cars/new",
+  "/(admin)/admin/cars/page": "/admin/cars",
+  "/(admin)/admin/dashboard/page": "/admin/dashboard",
+  "/(admin)/admin/page": "/admin",
+  "/(public)/cars/[id]/page": "/cars/[id]",
+  "/(public)/cars/page": "/cars",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/admin/bookings/route": "/api/admin/bookings",
+  "/api/admin/cars/[id]/route": "/api/admin/cars/[id]",
+  "/api/admin/cars/route": "/api/admin/cars",
+  "/api/admin/stats/route": "/api/admin/stats",
+  "/api/bookings/route": "/api/bookings",
+  "/api/cars/[id]/route": "/api/cars/[id]",
+  "/api/cars/route": "/api/cars",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/"
+}

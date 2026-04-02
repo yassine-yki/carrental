@@ -1,0 +1,21 @@
+{
+  "/(admin)/admin/bookings/page": "app/(admin)/admin/bookings/page.js",
+  "/(admin)/admin/cars/[id]/edit/page": "app/(admin)/admin/cars/[id]/edit/page.js",
+  "/(admin)/admin/cars/new/page": "app/(admin)/admin/cars/new/page.js",
+  "/(admin)/admin/cars/page": "app/(admin)/admin/cars/page.js",
+  "/(admin)/admin/dashboard/page": "app/(admin)/admin/dashboard/page.js",
+  "/(admin)/admin/page": "app/(admin)/admin/page.js",
+  "/(public)/cars/[id]/page": "app/(public)/cars/[id]/page.js",
+  "/(public)/cars/page": "app/(public)/cars/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/admin/bookings/route": "app/api/admin/bookings/route.js",
+  "/api/admin/cars/[id]/route": "app/api/admin/cars/[id]/route.js",
+  "/api/admin/cars/route": "app/api/admin/cars/route.js",
+  "/api/admin/stats/route": "app/api/admin/stats/route.js",
+  "/api/bookings/route": "app/api/bookings/route.js",
+  "/api/cars/[id]/route": "app/api/cars/[id]/route.js",
+  "/api/cars/route": "app/api/cars/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js"
+}
