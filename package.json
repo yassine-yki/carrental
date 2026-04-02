@@ -12,7 +12,8 @@
     "db:push": "drizzle-kit push",
     "db:seed": "tsx src/db/seed.ts",
     "db:studio": "drizzle-kit studio",
-    "db:reset": "rm -f local.db && pnpm db:push && pnpm db:seed"
+    "db:reset": "rm -f local.db && pnpm db:push && pnpm db:seed",
+    "db:migrate:turso": "tsx src/db/migrate-turso.ts"
   },
   "dependencies": {
     "@cloudflare/next-on-pages": "^1.13.16",

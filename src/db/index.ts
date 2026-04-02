@@ -1,11 +1,11 @@
-import { drizzle } from "drizzle-orm/libsql";
-import { createClient } from "@libsql/client";
-import * as schema from "./schema";
+import { defineConfig } from "drizzle-kit";
 
-// Local dev: SQLite file on disk  →  "file:local.db"
-// Production: set DATABASE_URL to your Turso or D1 HTTP endpoint
-const client = createClient({
-  url: process.env.DATABASE_URL ?? "file:local.db",
+export default defineConfig({
+  schema: "./src/db/schema.ts",
+  out: "./drizzle",
+  dialect: "sqlite",
+  dbCredentials: {
+    url: process.env.DATABASE_URL ?? "file:local.db",
+    authToken: process.env.DATABASE_AUTH_TOKEN,
+  },
 });
-
-export const db = drizzle(client, { schema });
