@@ -1,0 +1,123 @@
+{
+  "common": {
+    "brandName": "CarRental",
+    "language": "Language",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "noResults": "No results found",
+    "perDay": "/day",
+    "currency": "MAD"
+  },
+  "nav": {
+    "home": "Home",
+    "cars": "Our Cars",
+    "about": "About",
+    "contact": "Contact",
+    "admin": "Admin"
+  },
+  "home": {
+    "hero": {
+      "title": "Rent your perfect car in Morocco",
+      "subtitle": "Quality vehicles at the best prices. Book online, pay on pickup.",
+      "cta": "Browse cars"
+    },
+    "features": {
+      "noCreditCard": "No credit card needed",
+      "noCreditCardDesc": "Pay cash when you pick up the car",
+      "freeCancel": "Free cancellation",
+      "freeCancelDesc": "Cancel up to 24h before pickup at no cost",
+      "support": "24/7 Support",
+      "supportDesc": "Call us anytime, we're always here to help"
+    }
+  },
+  "cars": {
+    "title": "Our fleet",
+    "subtitle": "Choose from our selection of well-maintained vehicles",
+    "filters": {
+      "all": "All",
+      "category": "Category",
+      "transmission": "Transmission",
+      "priceRange": "Price range",
+      "seats": "Seats",
+      "clear": "Clear filters"
+    },
+    "card": {
+      "seats": "{count} seats",
+      "bookNow": "Book now",
+      "details": "View details",
+      "unavailable": "Unavailable"
+    },
+    "detail": {
+      "specs": "Specifications",
+      "year": "Year",
+      "fuel": "Fuel type",
+      "transmission": "Transmission",
+      "seats": "Seats",
+      "category": "Category",
+      "bookThisCar": "Book this car"
+    }
+  },
+  "booking": {
+    "title": "Book this car",
+    "pickupDate": "Pickup date",
+    "returnDate": "Return date",
+    "yourInfo": "Your information",
+    "fullName": "Full name",
+    "phone": "Phone number",
+    "email": "Email (optional)",
+    "notes": "Special requests (optional)",
+    "summary": "Booking summary",
+    "days": "{count} days",
+    "total": "Total",
+    "payOnPickup": "Pay on pickup (cash)",
+    "submit": "Confirm booking",
+    "submitting": "Submitting...",
+    "success": {
+      "title": "Booking confirmed!",
+      "message": "We'll call you at {phone} to confirm the details. Please arrive at our office on {date}.",
+      "bookingRef": "Booking reference: #{id}"
+    },
+    "errors": {
+      "unavailable": "This car is not available for the selected dates",
+      "failed": "Booking failed. Please try again."
+    }
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "cars": "Cars",
+      "bookings": "Bookings"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "totalBookings": "Total bookings",
+      "pendingBookings": "Pending",
+      "revenue": "Total revenue",
+      "activeCars": "Active cars"
+    },
+    "cars": {
+      "title": "Manage cars",
+      "addCar": "Add car",
+      "editCar": "Edit car",
+      "noCars": "No cars yet. Add your first car.",
+      "confirmDelete": "Are you sure you want to delete this car?"
+    },
+    "bookings": {
+      "title": "Bookings",
+      "noBookings": "No bookings yet.",
+      "updateStatus": "Update status",
+      "customer": "Customer",
+      "car": "Car",
+      "dates": "Dates",
+      "amount": "Amount",
+      "status": "Status"
+    }
+  }
+}

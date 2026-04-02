@@ -1,0 +1,123 @@
+{
+  "common": {
+    "brandName": "CarRental",
+    "language": "Langue",
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "retry": "Réessayer",
+    "back": "Retour",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "search": "Rechercher",
+    "noResults": "Aucun résultat",
+    "perDay": "/jour",
+    "currency": "MAD"
+  },
+  "nav": {
+    "home": "Accueil",
+    "cars": "Nos Voitures",
+    "about": "À propos",
+    "contact": "Contact",
+    "admin": "Admin"
+  },
+  "home": {
+    "hero": {
+      "title": "Louez la voiture idéale au Maroc",
+      "subtitle": "Des véhicules de qualité aux meilleurs prix. Réservez en ligne, payez à la prise en charge.",
+      "cta": "Voir les voitures"
+    },
+    "features": {
+      "noCreditCard": "Pas de carte bancaire",
+      "noCreditCardDesc": "Payez en espèces à la prise en charge du véhicule",
+      "freeCancel": "Annulation gratuite",
+      "freeCancelDesc": "Annulez jusqu'à 24h avant la prise en charge sans frais",
+      "support": "Support 24h/24",
+      "supportDesc": "Appelez-nous à tout moment, nous sommes toujours disponibles"
+    }
+  },
+  "cars": {
+    "title": "Notre flotte",
+    "subtitle": "Choisissez parmi notre sélection de véhicules bien entretenus",
+    "filters": {
+      "all": "Tous",
+      "category": "Catégorie",
+      "transmission": "Transmission",
+      "priceRange": "Gamme de prix",
+      "seats": "Places",
+      "clear": "Effacer les filtres"
+    },
+    "card": {
+      "seats": "{count} places",
+      "bookNow": "Réserver",
+      "details": "Voir détails",
+      "unavailable": "Indisponible"
+    },
+    "detail": {
+      "specs": "Caractéristiques",
+      "year": "Année",
+      "fuel": "Carburant",
+      "transmission": "Transmission",
+      "seats": "Places",
+      "category": "Catégorie",
+      "bookThisCar": "Réserver cette voiture"
+    }
+  },
+  "booking": {
+    "title": "Réserver cette voiture",
+    "pickupDate": "Date de prise en charge",
+    "returnDate": "Date de retour",
+    "yourInfo": "Vos informations",
+    "fullName": "Nom complet",
+    "phone": "Numéro de téléphone",
+    "email": "Email (optionnel)",
+    "notes": "Demandes spéciales (optionnel)",
+    "summary": "Récapitulatif",
+    "days": "{count} jours",
+    "total": "Total",
+    "payOnPickup": "Paiement à la prise en charge (espèces)",
+    "submit": "Confirmer la réservation",
+    "submitting": "Envoi en cours...",
+    "success": {
+      "title": "Réservation confirmée !",
+      "message": "Nous vous appellerons au {phone} pour confirmer les détails. Veuillez vous présenter à notre agence le {date}.",
+      "bookingRef": "Référence : #{id}"
+    },
+    "errors": {
+      "unavailable": "Ce véhicule n'est pas disponible aux dates sélectionnées",
+      "failed": "La réservation a échoué. Veuillez réessayer."
+    }
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "cars": "Voitures",
+      "bookings": "Réservations"
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "totalBookings": "Total réservations",
+      "pendingBookings": "En attente",
+      "revenue": "Chiffre d'affaires",
+      "activeCars": "Voitures actives"
+    },
+    "cars": {
+      "title": "Gérer les voitures",
+      "addCar": "Ajouter une voiture",
+      "editCar": "Modifier la voiture",
+      "noCars": "Aucune voiture. Ajoutez votre première voiture.",
+      "confirmDelete": "Êtes-vous sûr de vouloir supprimer cette voiture ?"
+    },
+    "bookings": {
+      "title": "Réservations",
+      "noBookings": "Aucune réservation.",
+      "updateStatus": "Modifier le statut",
+      "customer": "Client",
+      "car": "Voiture",
+      "dates": "Dates",
+      "amount": "Montant",
+      "status": "Statut"
+    }
+  }
+}
