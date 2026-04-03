@@ -7,5 +7,6 @@
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
-  }
+  },
+  "find_additional_modules": true
 }
