@@ -18,7 +18,6 @@
     "db:migrate:turso": "tsx src/db/migrate-turso.ts"
   },
   "dependencies": {
-    "@libsql/client": "^0.17.2",
     "clsx": "^2.1.1",
     "date-fns": "^4.1.0",
     "drizzle-orm": "^0.45.2",
