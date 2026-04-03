@@ -71,7 +71,8 @@ export const getDb = cache(() => {
       }
 
       return {
-        rows: result.rows.map((row) => {
+        rows: result.rows.map((row: any[]) => {
+
           if (method === "get") {
             return result.columns.reduce((obj: any, col: string, i: number) => {
               obj[col] = row[i];
