@@ -1,5 +1,4 @@
-import { createClient } from "@libsql/client";
-
+import { createClient } from "@libsql/client/web";
 const url = process.env.DATABASE_URL;
 const authToken = process.env.DATABASE_AUTH_TOKEN;
 
