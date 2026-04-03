@@ -8,5 +8,11 @@
     "directory": ".open-next/assets",
     "binding": "ASSETS"
   },
-  "find_additional_modules": true
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "carrental",
+      "database_id": "a61e76ad-2c3c-48dd-a3cd-5aba5ef0d4b3"
+    }
+  ]
 }
