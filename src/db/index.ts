@@ -1,13 +1,20 @@
-import { drizzle } from "drizzle-orm/libsql/web";
-import { createClient } from "@libsql/client/web";
+import { drizzle } from "drizzle-orm/libsql/http";
+import { cache } from "react";
 import * as schema from "./schema";
 
-function getDb() {
-  const client = createClient({
-    url: process.env.DATABASE_URL ?? "file:local.db",
-    authToken: process.env.DATABASE_AUTH_TOKEN,
+export const getDb = cache(() => {
+  return drizzle({
+    connection: {
+      url: process.env.DATABASE_URL!,
+      authToken: process.env.DATABASE_AUTH_TOKEN!,
+    },
+    schema,
   });
-  return drizzle(client, { schema });
-}
+});
 
-export const db = getDb();
+// Keep this export so all existing code still works
+export const db = new Proxy({} as ReturnType<typeof getDb>, {
+  get(_, prop) {
+    return (getDb() as any)[prop];
+  },
+});
