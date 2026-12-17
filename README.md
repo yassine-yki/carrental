@@ -1,4 +1,4 @@
-# 🚗 CarRental — Plateforme de gestion de location de voitures
+#  CarRental — Plateforme de gestion de location de voitures
 
 Une plateforme moderne de location de voitures conçue pour le marché marocain. Parcourez les véhicules disponibles, comparez les prix et effectuez vos réservations en ligne. La plateforme comprend également un tableau de bord d'administration permettant de gérer les véhicules, les réservations et les opérations de location.
 
@@ -6,16 +6,16 @@ Une plateforme moderne de location de voitures conçue pour le marché marocain.
 
 ---
 
-## ✨ Fonctionnalités
+##  Fonctionnalités
 
-### 🚘 Consultation des véhicules
+###  Consultation des véhicules
 
 - Consulter la flotte de véhicules disponibles.
 - Filtrer les véhicules par catégorie, transmission, fourchette de prix et nombre de places.
 - Consulter les caractéristiques détaillées et les galeries photos des véhicules.
 - Afficher les tarifs journaliers en dirhams marocains (MAD).
 
-### 📅 Système de réservation
+###  Système de réservation
 
 - Effectuer une demande de réservation sans créer de compte.
 - Sélectionner les dates de prise en charge et de restitution.
@@ -25,7 +25,7 @@ Une plateforme moderne de location de voitures conçue pour le marché marocain.
 - Enregistrer les coordonnées des clients et les détails des réservations.
 - Mettre automatiquement à jour le statut des réservations arrivées à expiration.
 
-### 🛠️ Tableau de bord d'administration
+###  Tableau de bord d'administration
 
 - Consulter les statistiques des réservations et les revenus générés.
 - Gérer la flotte de véhicules (ajout, modification et suppression).
@@ -33,7 +33,7 @@ Une plateforme moderne de location de voitures conçue pour le marché marocain.
 - Modifier le statut des réservations.
 - Suivre la disponibilité des véhicules et leur état d'entretien.
 
-### 🌍 Internationalisation
+###  Internationalisation
 
 - Interfaces disponibles en français et en anglais.
 - Fichiers de traduction centralisés.
@@ -41,7 +41,7 @@ Une plateforme moderne de location de voitures conçue pour le marché marocain.
 
 ---
 
-## 🧰 Technologies utilisées
+## Technologies utilisées
 
 | Technologie | Utilisation |
 |---|---|
@@ -58,7 +58,7 @@ Une plateforme moderne de location de voitures conçue pour le marché marocain.
 
 ---
 
-## 📂 Structure du projet
+##  Structure du projet
 
 ```text
 carrental/
@@ -121,7 +121,7 @@ carrental/
 
 ---
 
-## 🚀 Installation et démarrage
+##  Installation et démarrage
 
 ### Prérequis
 
@@ -266,7 +266,7 @@ Avant le déploiement, assurez-vous que votre base de données Cloudflare D1 est
 
 ---
 
-## ⚠️ Sécurité
+## Sécurité
 
 Le système de connexion administrateur actuel repose sur une vérification de mot de passe côté client, adaptée uniquement à une démonstration. Il ne fournit ni authentification côté serveur ni autorisation des routes API.
 
@@ -274,7 +274,7 @@ Avant toute utilisation en production, il est nécessaire de mettre en place un 
 
 ---
 
-## 👨‍💻 Auteur
+##  Auteur
 
 **Yassine**
 
